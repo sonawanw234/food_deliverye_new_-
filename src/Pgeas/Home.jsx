@@ -8,7 +8,7 @@ import { RxCross2 } from "react-icons/rx";
 import Card1 from '../components/Card1'
 import { useSelector } from 'react-redux'
 import Hero from '../components/Hero'
-import Footer from '../components/footer'
+import Footer from '../components/Footer'
 import { motion } from "motion/react"
 
 function Home() {
